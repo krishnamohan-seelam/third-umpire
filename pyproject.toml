@@ -7,7 +7,9 @@ authors = [
     { name = "krishnamohan-seelam", email = "krishnamohan.seelam@outlook.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "typer>=0.29.5",
+]
 
 [project.scripts]
 third-umpire = "third_umpire:main"
@@ -15,3 +17,8 @@ third-umpire = "third_umpire:main"
 [build-system]
 requires = ["uv_build>=0.9.17,<0.10.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

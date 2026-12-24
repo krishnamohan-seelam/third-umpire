@@ -40,13 +40,22 @@ Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
 git clone https://github.com/krishnamohan-seelam/third-umpire.git
 cd third-umpire
 uv sync
-uv run third-umpire
+uv run third-umpire hello
+```
+
+## Running tests
+
+Tests use [pytest](https://docs.pytest.org/) and live in `tests/`. `uv sync` installs pytest as a dev dependency.
+
+```bash
+uv run pytest
 ```
 
 ## Project layout
 
 ```text
 src/third_umpire/   package source (entry point: third_umpire:main)
+tests/              pytest tests
 pyproject.toml      project metadata and build config (uv_build)
 .python-version     pinned Python version
 ```
